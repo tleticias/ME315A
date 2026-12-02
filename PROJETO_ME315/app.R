@@ -2,6 +2,7 @@
 # app.R
 # Aplicativo Shiny para calculo de credenciamento docente PPGE (IMECC/UNICAMP)
 # Suporta envio do Curriculo Lattes (.xml/.zip) ou entrada manual de artigos.
+# author: "Letícia Santos Tavares RA205470; Maria Luiza dos Santos de Queiroz RA183314; Letícia da Costa Venancio RA250125; Fernanda Caputo Borges 277153 "
 # ==============================================================================
 
 library(shiny)
